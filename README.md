@@ -1,16 +1,21 @@
-## Hi there 👋
+![Peeyush Agarwal](./hero.svg?v=4)
 
-<!--
-**peeyush211/peeyush211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm studying AI and machine learning at Manipal University. I mostly work with Python and enjoy learning how models make predictions and where they go wrong.
 
-Here are some ideas to get you started:
+I'm looking for an internship in machine learning or data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+![Gurugram, BookWise and FitTrack](./route.svg?v=6)
+
+- **Gurugram Real Estate Analyzer** — I trained a model on property listings and compared its prediction errors across neighbourhoods.
+- **BookWise** — I built a book recommendation app using Flask and PostgreSQL.
+- **FitTrack** — I built an app for tracking weight and logging meals.
+
+[View my repositories](https://github.com/peeyush211?tab=repositories)
+
+### Tools I've used
+
+![Python, pandas, scikit-learn, Flask, SQL, MongoDB, Matplotlib and Power BI](./stack.svg?v=7)
+
+![Thanks for stopping by! A cat watching the train at sunset](./city.svg?v=7)
