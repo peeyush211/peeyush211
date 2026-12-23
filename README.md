@@ -18,4 +18,4 @@ I'm looking for an internship in machine learning or data analysis.
 
 ![Python, pandas, scikit-learn, Flask, SQL, MongoDB, Matplotlib and Power BI](./stack.svg?v=8)
 
-![Shooting Stars](./city.svg?v=10)
+![Shooting Stars](./city.svg)
