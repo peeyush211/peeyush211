@@ -29,4 +29,4 @@
 
 ![Connect with me](./connect.svg?v=1)
 
-[GitHub profile](https://github.com/peeyush211) · [Coding practice](https://github.com/peeyush211/DSAAA)
+[GitHub profile](https://github.com/peeyush211) · [LinkedIn](https://www.linkedin.com/in/peeyush-agarwal-063b9a327/)
