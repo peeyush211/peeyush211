@@ -29,6 +29,6 @@
 
 ![Connect with me](./connect.svg?v=1)
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/peeyush-agarwal-063b9a327/)
-
 ![Contribution Express](./Contribution-Express/train.svg?v=1)
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/peeyush-agarwal-063b9a327/)
